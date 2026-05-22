@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basin Trail Mix · Ridgeline Foods</title>
+  <meta name="description" content="Basin Trail Mix — almonds, oats, cacao, dried cranberry, pumpkin seed." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/colors_and_type.css" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="Ridgeline Foods home">
+        <img src="assets/mark-ridge.svg" alt="" />
+        <span class="nav-brand-word">Ridgeline</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="shop.html" class="is-active">Shop</a>
+        <a href="index.html#subscribe">Subscribe</a>
+        <a href="story.html">Our story</a>
+        <a href="field-notes.html">Field notes</a>
+        <a href="wholesale.html">Wholesale</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Search"><i data-lucide="search" style="width:18px;height:18px"></i></button>
+        <button class="nav-icon-btn" aria-label="Account"><i data-lucide="user" style="width:18px;height:18px"></i></button>
+        <button class="nav-cart" aria-label="Cart">
+          <i data-lucide="shopping-bag" style="width:16px;height:16px"></i>
+          <span class="nav-cart-num">2</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container pdp">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <a href="shop.html">Shop</a>
+      <span class="sep">/</span>
+      <span>Basin Trail Mix</span>
+    </nav>
+
+    <div class="pdp-grid">
+      <div class="pdp-art">
+        <div class="topo"></div>
+        <img src="assets/illustration-trailmix.svg" alt="Illustrated Basin Trail Mix" />
+      </div>
+      <div class="pdp-info">
+        <div class="sku">RDG-TM-08 · 8 oz · 227 g</div>
+        <h1>Basin Trail Mix.</h1>
+        <p class="pdp-lede">
+          Almonds, oats, cacao, dried cranberry, pumpkin seed, and a pinch of Colorado sea salt.
+          Cold-pressed, never extruded. Six ingredients, one bag, no surprises.
+        </p>
+
+        <div class="pdp-stats">
+          <div class="pdp-stat"><div class="n">12g</div><div class="l">protein</div></div>
+          <div class="pdp-stat"><div class="n">6g</div><div class="l">sugar</div></div>
+          <div class="pdp-stat"><div class="n">6</div><div class="l">ingredients</div></div>
+        </div>
+
+        <div class="pdp-price-row">
+          <span class="price">$14.00</span>
+          <span class="per">$1.75 / oz · ships in 1–2 days</span>
+        </div>
+
+        <div class="pdp-buy">
+          <div class="option-row">
+            <button class="opt" data-opt="single">
+              <div class="label">One-time</div>
+              <div class="sub">$14.00</div>
+            </button>
+            <button class="opt is-on" data-opt="sub">
+              <div class="label">Subscribe</div>
+              <div class="sub">$11.90 every 4 weeks</div>
+              <span class="save">Save 15%</span>
+            </button>
+          </div>
+          <div class="qty-row">
+            <div class="qty">
+              <button aria-label="Decrease quantity" data-q="-1">−</button>
+              <span class="v" id="qty">1</span>
+              <button aria-label="Increase quantity" data-q="1">+</button>
+            </div>
+            <button class="add-btn">Add to pack</button>
+          </div>
+          <div class="pdp-trust">
+            <div><i data-lucide="truck" style="width:14px;height:14px"></i> Free shipping over $40</div>
+            <div><i data-lucide="leaf" style="width:14px;height:14px"></i> Compostable wrapper</div>
+            <div><i data-lucide="refresh-ccw" style="width:14px;height:14px"></i> Pause anytime</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="pdp-tabs" role="tablist">
+      <button class="pdp-tab is-on" data-tab="ing" role="tab" aria-selected="true">Ingredients</button>
+      <button class="pdp-tab" data-tab="nut" role="tab" aria-selected="false">Nutrition</button>
+      <button class="pdp-tab" data-tab="src" role="tab" aria-selected="false">Sourcing</button>
+    </div>
+
+    <section class="pdp-panel" id="panel-ing">
+      <div class="ingredient-row">
+        <div class="ingredient">
+          <div class="nm">Almonds</div>
+          <div class="pl">Capay Valley, CA</div>
+          <p class="desc">Dry-farmed Nonpareil almonds, slow-roasted in Denver in 40-lb batches.</p>
+        </div>
+        <div class="ingredient">
+          <div class="nm">Steel-cut oats</div>
+          <div class="pl">Cibola County, NM</div>
+          <p class="desc">Regenerative-certified, toasted whole. No instant, no quick-cut.</p>
+        </div>
+        <div class="ingredient">
+          <div class="nm">Cacao nibs</div>
+          <div class="pl">Tabasco, MX</div>
+          <p class="desc">Fair-trade, fermented seven days, never Dutched.</p>
+        </div>
+        <div class="ingredient">
+          <div class="nm">Dried cranberry</div>
+          <div class="pl">Wisconsin</div>
+          <p class="desc">Apple-juice sweetened. No cane sugar, no oil coating.</p>
+        </div>
+        <div class="ingredient">
+          <div class="nm">Pumpkin seed</div>
+          <div class="pl">Estancia, NM</div>
+          <p class="desc">Hulled, dry-roasted. Nothing added.</p>
+        </div>
+        <div class="ingredient">
+          <div class="nm">Sea salt</div>
+          <div class="pl">Colorado</div>
+          <p class="desc">Hand-harvested from a high-desert evaporation pond outside Crestone.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pdp-panel" id="panel-nut" hidden>
+      <div class="nutrition-card">
+        <h3>Nutrition facts</h3>
+        <div class="serving">Serving size — 1 oz (28 g) · About 8 servings per bag</div>
+        <table>
+          <tr class="heavy"><td>Calories</td><td>150</td></tr>
+          <tr><td>Total fat</td><td>9 g</td></tr>
+          <tr><td>&nbsp;&nbsp;Saturated fat</td><td>1 g</td></tr>
+          <tr><td>Sodium</td><td>40 mg</td></tr>
+          <tr><td>Total carbohydrate</td><td>12 g</td></tr>
+          <tr><td>&nbsp;&nbsp;Dietary fiber</td><td>3 g</td></tr>
+          <tr><td>&nbsp;&nbsp;Total sugars</td><td>6 g</td></tr>
+          <tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Includes added sugars</td><td>0 g</td></tr>
+          <tr class="heavy"><td>Protein</td><td>12 g</td></tr>
+        </table>
+        <p style="font-size: 12px; color: var(--fg-3); margin-top: 16px;">
+          Contains: almonds. May contain traces of other tree nuts. Made in a facility that processes peanuts.
+        </p>
+      </div>
+    </section>
+
+    <section class="pdp-panel" id="panel-src" hidden>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 880px;">
+        <div>
+          <h3 style="font-family: var(--font-display); font-size: 30px; font-weight: 400; letter-spacing: -0.01em; margin: 0 0 12px;">Six ingredients. Four growers.</h3>
+          <p style="font-size: 15px; color: var(--fg-2); line-height: 1.6;">
+            We know each of our growers by their first name and what their kitchen looks like.
+            Capay Valley almonds. Cibola County oats. Cacao from a single fermentary in Tabasco.
+            That's the entire supply chain. If something changes, you'll read about it on the
+            <a href="field-notes.html" class="link">field notes</a>.
+          </p>
+        </div>
+        <div style="background: var(--rf-bone-200); border-radius: var(--r-lg); padding: 22px;">
+          <div class="eyebrow-row" style="margin-bottom: 12px;"><span class="eyebrow-dot"></span>Batch · spring 2026</div>
+          <div style="font-family: var(--font-mono); font-size: 14px; color: var(--fg-1); line-height: 1.8;">
+            Roasted &nbsp;·&nbsp; Mar 14, 2026<br />
+            Packed &nbsp;·&nbsp; Mar 17, 2026<br />
+            Best by &nbsp;·&nbsp; Sep 17, 2026
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section style="margin-top: 80px;">
+      <div class="section-head" style="flex-direction: row; justify-content: space-between; align-items: flex-end;">
+        <div>
+          <div class="eyebrow-row"><span class="eyebrow-dot"></span>Reviews · 4.9 / 5 · 412 verified</div>
+          <h2 class="h-display" style="font-size: 44px;">What folks say.</h2>
+        </div>
+        <a href="#" class="btn btn-ghost btn-sm">Read all reviews <i data-lucide="arrow-right" style="width:14px;height:14px"></i></a>
+      </div>
+      <div class="review-grid">
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p class="body">"Replaced three of my old gas-station bars with this. Stays together in my pack for a week, no oil ring on the bag."</p>
+          <div class="who">Marisol K. · Boulder, CO · verified buyer</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p class="body">"Six ingredients, all spelled like real words. I read the bag and laughed."</p>
+          <div class="who">Jordan T. · Portland, OR · verified buyer</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <p class="body">"Wish there was a larger bag. The 8oz disappears on a long Saturday."</p>
+          <div class="who">Hank W. · Bozeman, MT · verified buyer</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELATED -->
+    <section style="margin-top: 80px;">
+      <div class="section-head">
+        <div class="eyebrow-row"><span class="eyebrow-dot"></span>Pairs well with</div>
+        <h2 class="h-display" style="font-size: 44px;">Round out the pack.</h2>
+      </div>
+      <div class="product-grid">
+        <a class="product-card" href="product.html">
+          <div class="product-art"><img src="assets/illustration-jar.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-AB-12</div>
+            <h3 class="product-name">Almond Butter</h3>
+            <p class="product-desc">Single-origin California almonds, slow-roasted. Nothing else.</p>
+            <div class="product-foot">
+              <span class="product-price">$18.00</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+        <a class="product-card" href="product.html">
+          <span class="product-tag">New</span>
+          <div class="product-art is-bar"><img src="assets/illustration-bar.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-PB-CS</div>
+            <h3 class="product-name">Cacao + Sea Salt Bar</h3>
+            <p class="product-desc">12 g plant protein. Cold-pressed, never extruded.</p>
+            <div class="product-foot">
+              <span class="product-price">$3.50</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+        <a class="product-card" href="product.html">
+          <div class="product-art"><img src="assets/illustration-trailmix.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-TM-09</div>
+            <h3 class="product-name">Granite Trail Mix</h3>
+            <p class="product-desc">Pecans, sunflower seed, dried cherry, dark chocolate, smoked salt.</p>
+            <div class="product-foot">
+              <span class="product-price">$15.00</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-wordmark.svg" alt="Ridgeline Foods" />
+        <p class="footer-tag">Premium snacks for the long carry. Denver, CO.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width:16px;height:16px"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube" style="width:16px;height:16px"></i></a>
+          <a href="#" aria-label="Strava"><i data-lucide="activity" style="width:16px;height:16px"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Shop</div>
+        <ul>
+          <li><a href="shop.html">Trail mixes</a></li>
+          <li><a href="shop.html">Nut butters</a></li>
+          <li><a href="shop.html">Protein bars</a></li>
+          <li><a href="shop.html">Variety packs</a></li>
+          <li><a href="shop.html">Gift cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Learn</div>
+        <ul>
+          <li><a href="story.html">Our sourcing</a></li>
+          <li><a href="field-notes.html">Field notes</a></li>
+          <li><a href="field-notes.html">Recipes</a></li>
+          <li><a href="story.html">Sustainability</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Wholesale</div>
+        <ul>
+          <li><a href="wholesale.html">For grocers</a></li>
+          <li><a href="wholesale.html">For outfitters</a></li>
+          <li><a href="wholesale.html">For corporate</a></li>
+          <li><a href="wholesale.html">Become a stockist</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Company</div>
+        <ul>
+          <li><a href="story.html">About</a></li>
+          <li><a href="field-notes.html">Press</a></li>
+          <li><a href="story.html">Careers</a></li>
+          <li><a href="faq.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <div>© 2026 Ridgeline Foods, PBC · Denver, CO</div>
+      <div class="footer-legal-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Tabs
+    const tabs = document.querySelectorAll('.pdp-tab');
+    const panels = { ing: 'panel-ing', nut: 'panel-nut', src: 'panel-src' };
+    tabs.forEach(t => t.addEventListener('click', () => {
+      tabs.forEach(x => { x.classList.remove('is-on'); x.setAttribute('aria-selected', 'false'); });
+      t.classList.add('is-on'); t.setAttribute('aria-selected', 'true');
+      Object.entries(panels).forEach(([k, id]) => {
+        document.getElementById(id).hidden = (k !== t.dataset.tab);
+      });
+    }));
+
+    // Buy options
+    document.querySelectorAll('.pdp-buy .opt').forEach(opt => opt.addEventListener('click', () => {
+      document.querySelectorAll('.pdp-buy .opt').forEach(o => o.classList.remove('is-on'));
+      opt.classList.add('is-on');
+    }));
+
+    // Quantity
+    const q = document.getElementById('qty');
+    document.querySelectorAll('.pdp-buy .qty button').forEach(b => b.addEventListener('click', () => {
+      const v = Math.max(1, parseInt(q.textContent, 10) + parseInt(b.dataset.q, 10));
+      q.textContent = v;
+    }));
+
+    window.addEventListener('load', () => window.lucide && window.lucide.createIcons());
+  </script>
+</body>
+</html>

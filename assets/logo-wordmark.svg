@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 110" role="img" aria-label="Ridgeline Foods">
+  <defs>
+    
+  </defs>
+
+  
+  <g transform="translate(8 22)" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 46 L14 28 L22 36 L34 14 L46 32 L56 24 L68 40 L78 30"></path>
+    <path d="M2 56 L14 40 L22 46 L34 26 L46 42 L56 36 L68 50 L78 42" opacity="0.45"></path>
+  </g>
+
+  
+  <text x="100" y="58" class="rl-word" font-size="48" fill="currentColor">Ridgeline</text>
+  <text x="299" y="58" class="rl-foods" font-size="16" fill="currentColor">FOODS</text>
+
+  
+  <line x1="100" y1="74" x2="118" y2="74" stroke="currentColor" stroke-width="1" opacity="0.5"></line>
+  <text x="126" y="78" class="rl-loc" font-size="9" fill="currentColor" opacity="0.55">DENVER · COLORADO</text>
+</svg>
