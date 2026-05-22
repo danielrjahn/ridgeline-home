@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px 24px; background: var(--bg); }
+  .meta { font: 600 10px/1 var(--font-sans); letter-spacing: var(--tr-eyebrow); text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+
+  .card-bone { background: #fff; border: 1px solid var(--border); border-radius: var(--r-lg); padding: 14px 16px; box-shadow: var(--shadow-sm); }
+  .card-sand { background: var(--rf-bone-200); border-radius: var(--r-lg); padding: 14px 16px; }
+  .card-granite { background: var(--rf-stone-900); color: var(--rf-bone-50); border-radius: var(--r-lg); padding: 14px 16px; }
+
+  .card-title { font-family: var(--font-display); font-style: italic; font-size: 22px; line-height: 1.05; }
+  .card-meta  { font: 11px/1 var(--font-sans); color: var(--fg-3); margin-top: 4px; letter-spacing: 0.02em; }
+  .card-body  { font: 13px/1.5 var(--font-sans); margin-top: 10px; }
+  .card-granite .card-meta { color: var(--rf-sand-400); }
+  .price { font: 600 14px/1 var(--font-mono); margin-top: 10px; }
+</style></head>
+<body>
+  <div class="meta">Card recipes</div>
+  <div class="grid">
+    <div class="card-bone">
+      <div class="card-title">Bone card</div>
+      <div class="card-meta">White surface · default</div>
+      <div class="card-body">For product cards, settings panels, and most product UI.</div>
+      <div class="price">$14.00</div>
+    </div>
+    <div class="card-sand">
+      <div class="card-title">Sandstone card</div>
+      <div class="card-meta">No border · grouped content</div>
+      <div class="card-body">Use when several blocks need to feel like one panel.</div>
+    </div>
+    <div class="card-granite">
+      <div class="card-title">Granite card</div>
+      <div class="card-meta">Inverse · pull quotes &amp; CTAs</div>
+      <div class="card-body">Used sparingly. One per page, max.</div>
+    </div>
+  </div>
+</body></html>

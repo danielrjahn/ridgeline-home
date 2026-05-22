@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Ridgeline Foods · Deck Template</title>
+  <link rel="stylesheet" href="../colors_and_type.css" />
+  <script src="deck-stage.js"></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --slide-bg: var(--rf-bone-100);
+      --slide-ink: var(--rf-stone-900);
+    }
+    html, body { margin: 0; background: var(--rf-stone-800); }
+    deck-stage section {
+      width: 1920px; height: 1080px;
+      background: var(--slide-bg);
+      color: var(--slide-ink);
+      position: relative;
+      overflow: hidden;
+      padding: 96px 120px;
+      box-sizing: border-box;
+      font-family: var(--font-sans);
+      display: flex; flex-direction: column;
+    }
+    .corner-mark {
+      position: absolute; top: 56px; left: 120px;
+      display: flex; align-items: center; gap: 14px;
+      font-family: var(--font-display); font-style: italic; font-size: 28px;
+      color: var(--fg-1);
+    }
+    .corner-mark img { height: 18px; color: var(--fg-1); }
+    .page-num {
+      position: absolute; bottom: 56px; right: 120px;
+      font: 500 18px/1 var(--font-mono);
+      color: var(--fg-3);
+      letter-spacing: 0.06em;
+    }
+
+    /* TITLE */
+    section.title { padding: 0; }
+    section.title .title-inner {
+      flex: 1; display: grid; grid-template-columns: 1.05fr 1fr; min-height: 0;
+    }
+    section.title .title-copy {
+      padding: 120px 120px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    section.title .title-art {
+      background:
+        url('../assets/pattern-topo.svg') center/cover,
+        var(--rf-bone-200);
+      border-left: 1px solid var(--border);
+      position: relative;
+    }
+    section.title .topo-mark {
+      position: absolute; bottom: 80px; right: 80px;
+      width: 220px; height: 220px;
+    }
+    section.title .eyebrow {
+      font: 600 18px/1 var(--font-sans);
+      letter-spacing: 0.24em; text-transform: uppercase;
+      color: var(--fg-3);
+    }
+    section.title h1 {
+      font-family: var(--font-display); font-weight: 400;
+      font-size: 152px; line-height: 0.94; letter-spacing: -0.02em;
+      margin: 0;
+    }
+    section.title h1 em { font-style: italic; color: var(--accent); }
+    section.title .meta {
+      font: 500 22px/1.4 var(--font-mono);
+      color: var(--fg-3);
+      letter-spacing: 0.02em;
+    }
+
+    /* SECTION DIVIDER */
+    section.divider {
+      background: var(--rf-stone-900);
+      color: var(--rf-bone-50);
+      justify-content: center;
+      padding-left: 180px;
+    }
+    section.divider .num {
+      font: 500 32px/1 var(--font-mono); color: var(--rf-ochre-300);
+      letter-spacing: 0.08em; margin-bottom: 32px;
+    }
+    section.divider h2 {
+      font-family: var(--font-display); font-style: italic; font-weight: 400;
+      font-size: 200px; line-height: 0.95; letter-spacing: -0.02em;
+      color: var(--rf-bone-50); margin: 0;
+    }
+    section.divider .rule {
+      width: 200px; height: 3px; background: var(--rf-ochre-500);
+      margin-top: 48px;
+    }
+    section.divider .corner-mark { color: var(--rf-bone-50); }
+    section.divider .corner-mark img { color: var(--rf-bone-50); }
+    section.divider .page-num { color: var(--rf-sand-400); }
+
+    /* CONTENT — headline + supporting */
+    section.content .head {
+      display: flex; align-items: flex-end; gap: 24px; justify-content: space-between;
+      margin-bottom: 64px;
+    }
+    section.content .head h2 {
+      font-family: var(--font-display); font-weight: 400;
+      font-size: 96px; line-height: 0.96; letter-spacing: -0.02em;
+      margin: 0; max-width: 1280px;
+    }
+    section.content .head h2 em { font-style: italic; color: var(--accent); }
+    section.content .head .stamp {
+      font: 600 16px/1 var(--font-mono); letter-spacing: 0.1em;
+      color: var(--fg-3); white-space: nowrap;
+    }
+    section.content .body {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px;
+      margin-top: 24px;
+    }
+    section.content .col h3 {
+      font: 600 22px/1.2 var(--font-sans);
+      color: var(--accent);
+      text-transform: uppercase; letter-spacing: 0.12em;
+      margin: 0 0 18px;
+    }
+    section.content .col p {
+      font: 400 28px/1.45 var(--font-sans);
+      color: var(--fg-2);
+      max-width: 480px;
+      margin: 0;
+    }
+    section.content .col .num {
+      font-family: var(--font-display); font-style: italic;
+      font-size: 88px; line-height: 1; color: var(--fg-1); margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+
+    /* KPI / NUMBERS */
+    section.kpi .head h2 { max-width: 1100px; }
+    section.kpi .kpi-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+      margin-top: 60px;
+    }
+    section.kpi .kpi {
+      background: #fff; border: 1px solid var(--border);
+      border-radius: 22px; padding: 36px 36px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    section.kpi .kpi .label {
+      font: 600 16px/1 var(--font-sans);
+      color: var(--fg-3);
+      letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    section.kpi .kpi .value {
+      font: 600 84px/1 var(--font-mono);
+      color: var(--fg-1);
+      letter-spacing: -0.02em;
+      font-feature-settings: "tnum" 1;
+    }
+    section.kpi .kpi .delta {
+      font: 500 18px/1 var(--font-mono);
+      color: var(--rf-pine-600);
+    }
+    section.kpi .kpi.danger .value { color: var(--rf-rust-500); }
+    section.kpi .kpi.warn  .value { color: var(--rf-ochre-600); }
+
+    /* QUOTE */
+    section.quote {
+      background: var(--rf-bone-200);
+      justify-content: center; align-items: center;
+      padding: 120px 240px;
+    }
+    section.quote .ridge { height: 36px; margin-bottom: 36px; color: var(--fg-1); }
+    section.quote blockquote {
+      font-family: var(--font-display); font-weight: 400;
+      font-size: 84px; line-height: 1.1; letter-spacing: -0.01em;
+      color: var(--fg-1); margin: 0; text-align: center; max-width: 1500px;
+      text-wrap: balance;
+    }
+    section.quote blockquote em { font-style: italic; color: var(--accent); }
+    section.quote .attr {
+      margin-top: 48px;
+      font: 500 22px/1.4 var(--font-sans);
+      color: var(--fg-3);
+      text-align: center;
+    }
+    section.quote .attr .name { color: var(--fg-1); font-weight: 600; }
+
+    /* COMPARE — two columns */
+    section.compare .head h2 { max-width: 1200px; }
+    section.compare .cols {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 40px;
+      margin-top: 60px; flex: 1;
+    }
+    section.compare .panel {
+      padding: 40px 44px;
+      border-radius: 22px;
+      display: flex; flex-direction: column; gap: 18px;
+    }
+    section.compare .panel.before {
+      background: #fff; border: 1px solid var(--border);
+    }
+    section.compare .panel.after {
+      background: var(--rf-stone-900); color: var(--rf-bone-50);
+    }
+    section.compare .panel .tag {
+      font: 600 16px/1 var(--font-sans); letter-spacing: 0.14em;
+      text-transform: uppercase;
+      align-self: flex-start;
+      padding: 8px 14px; border-radius: 999px;
+    }
+    section.compare .panel.before .tag { background: var(--rf-bone-200); color: var(--rf-stone-700); }
+    section.compare .panel.after .tag  { background: var(--accent); color: var(--accent-fg); }
+    section.compare .panel h3 {
+      font-family: var(--font-display); font-style: italic; font-weight: 400;
+      font-size: 56px; line-height: 1; margin: 8px 0 4px;
+    }
+    section.compare .panel ul {
+      list-style: none; padding: 0; margin: 8px 0 0;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    section.compare .panel li {
+      font: 400 24px/1.4 var(--font-sans);
+      display: flex; gap: 16px; align-items: flex-start;
+    }
+    section.compare .panel li::before {
+      content: ""; width: 16px; height: 2px; background: currentColor;
+      margin-top: 16px; opacity: 0.4; flex-shrink: 0;
+    }
+    section.compare .panel.after .big-num {
+      font-family: var(--font-display); font-style: italic;
+      font-size: 200px; line-height: 0.92;
+      color: var(--rf-ochre-300); margin-top: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    /* CTA */
+    section.cta {
+      background: var(--rf-stone-900); color: var(--rf-bone-50);
+      justify-content: center; align-items: center;
+      padding: 120px;
+      text-align: center;
+    }
+    section.cta .topo-bg {
+      position: absolute; inset: 0;
+      background: url('../assets/pattern-topo.svg') center/cover;
+      opacity: 0.08;
+      filter: invert(1);
+    }
+    section.cta .eyebrow {
+      font: 600 22px/1 var(--font-sans);
+      letter-spacing: 0.24em; text-transform: uppercase;
+      color: var(--rf-ochre-300);
+      margin-bottom: 40px;
+      position: relative;
+    }
+    section.cta h2 {
+      font-family: var(--font-display); font-weight: 400;
+      font-size: 168px; line-height: 0.96; letter-spacing: -0.02em;
+      margin: 0; position: relative;
+    }
+    section.cta h2 em { font-style: italic; color: var(--rf-ochre-300); }
+    section.cta .sub {
+      font: 400 32px/1.4 var(--font-sans);
+      color: var(--rf-sand-400);
+      margin-top: 40px; max-width: 1200px;
+      position: relative;
+    }
+    section.cta .corner-mark { color: var(--rf-bone-50); }
+    section.cta .corner-mark img { color: var(--rf-bone-50); }
+    section.cta .page-num { color: var(--rf-sand-400); }
+  </style>
+</head>
+<body>
+  <deck-stage>
+
+    <!-- 1 · Title -->
+    <section class="title" data-screen-label="01 Title">
+      <div class="title-inner">
+        <div class="title-copy">
+          <div class="eyebrow">Q1 2026 · Board Briefing</div>
+          <div>
+            <h1>Made for the<br /><em>long carry.</em></h1>
+            <div class="meta" style="margin-top: 48px;">
+              Ridgeline Foods, Inc. — Denver, CO<br />
+              Marcus Chen, CFO · Hannah Wexler, CEO
+            </div>
+          </div>
+          <div class="meta">May 2026</div>
+        </div>
+        <div class="title-art">
+          <img class="topo-mark" src="../assets/logo-monogram.svg" alt="" style="color: var(--rf-stone-900);" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · Section divider -->
+    <section class="divider" data-screen-label="02 Section">
+      <div class="corner-mark">
+        <img src="../assets/mark-ridge.svg" alt="" />
+        Ridgeline
+      </div>
+      <div class="num">— 01 —</div>
+      <h2>The state<br />of the basin.</h2>
+      <div class="rule"></div>
+      <div class="page-num">02 / 06</div>
+    </section>
+
+    <!-- 3 · Three-column content -->
+    <section class="content" data-screen-label="03 Three reasons">
+      <div class="corner-mark">
+        <img src="../assets/mark-ridge.svg" alt="" />
+        Ridgeline
+      </div>
+      <div class="head">
+        <h2>Three things,<br /><em>done well.</em></h2>
+        <div class="stamp">SPRING 2026 LINE</div>
+      </div>
+      <div class="body">
+        <div class="col">
+          <div class="num">01</div>
+          <h3>Trail mixes</h3>
+          <p>Almonds, oats, cacao, dried cranberry. Six ingredients, hand-portioned, packed at altitude in Denver.</p>
+        </div>
+        <div class="col">
+          <div class="num">02</div>
+          <h3>Nut butters</h3>
+          <p>Single-origin almonds and cashews, slow-roasted. One jar, one ingredient list, zero stabilizers.</p>
+        </div>
+        <div class="col">
+          <div class="num">03</div>
+          <h3>Protein bars</h3>
+          <p>Twelve grams of plant protein. Cold-pressed, never extruded. Holds together past mile six.</p>
+        </div>
+      </div>
+      <div class="page-num">03 / 06</div>
+    </section>
+
+    <!-- 4 · KPI -->
+    <section class="kpi" data-screen-label="04 Numbers">
+      <div class="corner-mark">
+        <img src="../assets/mark-ridge.svg" alt="" />
+        Ridgeline
+      </div>
+      <div class="head">
+        <h2>April closed <em>$1.3K</em><br />tighter than trailing average.</h2>
+        <div class="stamp">APRIL 2026 · UNAUDITED</div>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="label">Revenue · Apr</div>
+          <div class="value">$2.41M</div>
+          <div class="delta">+12.4% YoY</div>
+        </div>
+        <div class="kpi">
+          <div class="label">Gross margin</div>
+          <div class="value">38.6%</div>
+          <div class="delta">+180 bps QoQ</div>
+        </div>
+        <div class="kpi warn">
+          <div class="label">Freight accrual</div>
+          <div class="value">$84.8K</div>
+          <div class="delta" style="color: var(--rf-ochre-600);">±$2.1K (90% CI)</div>
+        </div>
+        <div class="kpi">
+          <div class="label">Days to close</div>
+          <div class="value">8</div>
+          <div class="delta">Target met</div>
+        </div>
+      </div>
+      <div class="page-num">04 / 06</div>
+    </section>
+
+    <!-- 5 · Before / After compare -->
+    <section class="compare" data-screen-label="05 Before & After">
+      <div class="corner-mark">
+        <img src="../assets/mark-ridge.svg" alt="" />
+        Ridgeline
+      </div>
+      <div class="head">
+        <h2>From trailing average<br />to <em>shipment-level estimate.</em></h2>
+        <div class="stamp">FREIGHT ACCRUAL · v1.4</div>
+      </div>
+      <div class="cols">
+        <div class="panel before">
+          <span class="tag">Before · Denise's workbook</span>
+          <h3>Trailing 3-mo avg.</h3>
+          <ul>
+            <li>One number per carrier</li>
+            <li>±$5K–$13K monthly variance</li>
+            <li>Lives in one person's head</li>
+            <li>Repeats last quarter, not this month</li>
+          </ul>
+        </div>
+        <div class="panel after">
+          <span class="tag">After · Ledger v1.4</span>
+          <h3>Shipment-level model.</h3>
+          <div class="big-num">±1.5%</div>
+          <ul>
+            <li>Per-shipment rate-card application</li>
+            <li>Accessorial &amp; tier-reset awareness</li>
+            <li>Auditable: every line traces to a shipment</li>
+          </ul>
+        </div>
+      </div>
+      <div class="page-num">05 / 06</div>
+    </section>
+
+    <!-- 6 · CTA -->
+    <section class="cta" data-screen-label="06 Close">
+      <div class="topo-bg"></div>
+      <div class="corner-mark">
+        <img src="../assets/mark-ridge.svg" alt="" />
+        Ridgeline
+      </div>
+      <div class="eyebrow">Thank you</div>
+      <h2>Built in the basin,<br /><em>made for the ridge.</em></h2>
+      <div class="sub">Questions, follow-ups, or freight-carrier horror stories →<br />marcus@ridgelinefoods.co</div>
+      <div class="page-num">06 / 06</div>
+    </section>
+
+  </deck-stage>
+</body>
+</html>

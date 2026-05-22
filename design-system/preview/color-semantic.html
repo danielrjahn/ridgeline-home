@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 22px 24px; background: var(--bg); }
+  .row { display:grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .chip { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--r-md); padding: 12px 14px; }
+  .chip .name { font: 600 11px/1 var(--font-mono); color: var(--fg-1); }
+  .chip .hex  { font: 10px/1.3 var(--font-mono); color: var(--fg-3); margin-top: 4px; }
+  .chip .swatches { display:flex; gap: 4px; margin-top: 10px; }
+  .chip .sq { width: 22px; height: 22px; border-radius: 4px; border: 1px solid rgba(0,0,0,.06); }
+  .label { font: 600 10px/1 var(--font-sans); letter-spacing: var(--tr-eyebrow); text-transform: uppercase; color: var(--fg-3); margin-bottom: 8px; }
+</style></head>
+<body>
+  <div class="label">Semantic tokens · light theme</div>
+  <div class="row">
+    <div class="chip">
+      <div class="name">accent</div>
+      <div class="hex">--rf-ochre-500</div>
+      <div class="swatches"><div class="sq" style="background:#F6E8CC"></div><div class="sq" style="background:#C9883B"></div><div class="sq" style="background:#A86B22"></div></div>
+    </div>
+    <div class="chip">
+      <div class="name">success</div>
+      <div class="hex">--rf-pine-600</div>
+      <div class="swatches"><div class="sq" style="background:#DDE5DC"></div><div class="sq" style="background:#2D4A3A"></div><div class="sq" style="background:#1A2D23"></div></div>
+    </div>
+    <div class="chip">
+      <div class="name">danger</div>
+      <div class="hex">--rf-rust-500</div>
+      <div class="swatches"><div class="sq" style="background:#F2D9CB"></div><div class="sq" style="background:#A0451E"></div><div class="sq" style="background:#6B2D11"></div></div>
+    </div>
+    <div class="chip">
+      <div class="name">info</div>
+      <div class="hex">--rf-sky-600</div>
+      <div class="swatches"><div class="sq" style="background:#8FA8BD"></div><div class="sq" style="background:#4F6E89"></div><div class="sq" style="background:#3B434B"></div></div>
+    </div>
+  </div>
+</body></html>

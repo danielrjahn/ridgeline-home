@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120">
+  <g stroke="#2E2B25" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path d="M20 24 L220 24 L218 96 L22 96 Z" fill="#2D4A3A"></path>
+    
+    <path d="M20 24 L26 18 L34 24 L42 18 L50 24 L58 18 L66 24 L74 18 L82 24 L90 18 L98 24 L106 18 L114 24 L122 18 L130 24 L138 18 L146 24 L154 18 L162 24 L170 18 L178 24 L186 18 L194 24 L202 18 L210 24 L218 18 L220 24" fill="#2D4A3A"></path>
+    
+    <rect x="36" y="40" width="168" height="42" fill="#F4EFE6"></rect>
+    <text x="120" y="60" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="16" fill="#2E2B25" stroke="none">Ridgeline</text>
+    <text x="120" y="72" text-anchor="middle" font-family="Geist, sans-serif" font-size="6" font-weight="600" letter-spacing="0.8" fill="#A86B22" stroke="none">CACAO + SEA SALT</text>
+  </g>
+</svg>

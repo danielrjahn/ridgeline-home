@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding: 0; background: var(--bg); }
+  .wrap { padding: 22px 24px; }
+  .meta { font: 600 10px/1 var(--font-sans); letter-spacing: var(--tr-eyebrow); text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+
+  .panel {
+    display: grid;
+    grid-template-columns: 0.95fr 1fr;
+    border-radius: var(--r-lg);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    background: var(--bg-card);
+    min-height: 220px;
+  }
+
+  .topo {
+    background:
+      url('../assets/pattern-topo.svg') center/cover,
+      var(--rf-bone-100);
+    border-right: 1px solid var(--border);
+    position: relative;
+  }
+  .topo .badge {
+    position: absolute; left: 14px; bottom: 14px;
+    background: rgba(244,239,230,0.92);
+    backdrop-filter: blur(6px);
+    border: 1px solid var(--border);
+    padding: 6px 10px;
+    border-radius: var(--r-pill);
+    font: 10px/1 var(--font-mono);
+    color: var(--rf-stone-700);
+    letter-spacing: 0.04em;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .topo .badge .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+
+  .content {
+    padding: 22px 26px;
+    display: flex; flex-direction: column; justify-content: center;
+    background: var(--bg-card);
+  }
+  .ridge { display: block; color: var(--fg-1); height: 22px; margin-bottom: 14px; }
+  .display { font-family: var(--font-display); font-size: 32px; line-height: 1.05; letter-spacing: -0.02em; color: var(--fg-1); }
+  .display em { font-style: italic; color: var(--accent); }
+  .body { font: 13px/1.5 var(--font-sans); color: var(--fg-2); margin-top: 10px; max-width: 360px; }
+  .rule { font: 10px/1.45 var(--font-mono); color: var(--rf-pine-600); margin-top: 14px; padding-left: 10px; border-left: 2px solid var(--rf-pine-600); }
+</style></head>
+<body>
+  <div class="wrap">
+    <div class="meta">Background motif — topo lines, anchored to a panel</div>
+    <div class="panel">
+      <div class="topo">
+        <span class="badge"><span class="dot"></span>pattern-topo.svg</span>
+      </div>
+      <div class="content">
+        <img src="../assets/mark-ridge.svg" class="ridge" alt="" />
+        <div class="display">Built in the basin, <em>made for the ridge.</em></div>
+        <div class="body">Pair the contour pattern with a clean text surface — never run type directly over the lines.</div>
+        <div class="rule">Rule · always anchored to a section. Never full-bleed under copy.</div>
+      </div>
+    </div>
+  </div>
+</body></html>

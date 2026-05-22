@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px 24px; background: var(--bg); }
+  .meta { font: 600 10px/1 var(--font-sans); letter-spacing: var(--tr-eyebrow); text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+  .row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+  .item { display:flex; flex-direction:column; align-items:center; gap:8px; }
+  .shape { width: 70px; height: 56px; background: var(--rf-ochre-500); }
+  .name { font: 600 11px/1 var(--font-sans); color: var(--fg-1); }
+  .lbl { font: 11px/1 var(--font-mono); color: var(--fg-3); }
+</style></head>
+<body>
+  <div class="meta">Radii — corner language</div>
+  <div class="row">
+    <div class="item"><div class="shape" style="border-radius:2px;"></div><div class="name">--r-xs</div><div class="lbl">2 px · data tables</div></div>
+    <div class="item"><div class="shape" style="border-radius:4px;"></div><div class="name">--r-sm</div><div class="lbl">4 px · chips, swatches</div></div>
+    <div class="item"><div class="shape" style="border-radius:8px;"></div><div class="name">--r-md</div><div class="lbl">8 px · buttons, inputs</div></div>
+    <div class="item"><div class="shape" style="border-radius:14px;"></div><div class="name">--r-lg</div><div class="lbl">14 px · cards</div></div>
+    <div class="item"><div class="shape" style="border-radius:22px;"></div><div class="name">--r-xl</div><div class="lbl">22 px · hero / jars</div></div>
+    <div class="item"><div class="shape" style="border-radius:999px;"></div><div class="name">--r-pill</div><div class="lbl">∞ · tags, avatars</div></div>
+  </div>
+</body></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px 24px; background: var(--bg); }
+  .meta { font: 600 10px/1 var(--font-sans); letter-spacing: var(--tr-eyebrow); text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+  .row { display:flex; flex-wrap:wrap; gap: 10px 12px; align-items: center; }
+
+  .btn { font-family: var(--font-sans); font-size: 14px; font-weight: 500; line-height: 1; border-radius: var(--r-md); padding: 11px 16px; border: 1px solid transparent; cursor: pointer; transition: all var(--dur-fast) var(--ease-out); display: inline-flex; align-items: center; gap: 8px; }
+  .btn-primary { background: var(--accent); color: var(--accent-fg); }
+  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-secondary { background: transparent; color: var(--fg-1); border-color: var(--border-ink); }
+  .btn-secondary:hover { background: var(--bg-inset); }
+  .btn-ghost { background: transparent; color: var(--fg-1); }
+  .btn-ghost:hover { background: var(--bg-inset); }
+  .btn-ink { background: var(--rf-stone-900); color: var(--rf-bone-50); }
+  .btn-pine { background: var(--rf-pine-600); color: var(--rf-bone-50); }
+  .btn-danger { background: transparent; color: var(--rf-rust-500); border-color: var(--rf-rust-500); }
+  .btn-sm { font-size: 12px; padding: 7px 11px; }
+  .btn-lg { font-size: 16px; padding: 14px 22px; }
+  .btn .ic { width: 14px; height: 14px; }
+</style></head>
+<body>
+  <div class="meta">Buttons</div>
+  <div class="row">
+    <button class="btn btn-primary">Add to pack</button>
+    <button class="btn btn-ink">Checkout</button>
+    <button class="btn btn-pine">Book accrual</button>
+    <button class="btn btn-secondary">View invoices</button>
+    <button class="btn btn-ghost">Cancel</button>
+    <button class="btn btn-danger">Reverse entry</button>
+  </div>
+  <div class="row" style="margin-top:14px;">
+    <button class="btn btn-primary btn-sm">Small CTA</button>
+    <button class="btn btn-primary btn-lg">Large CTA</button>
+    <button class="btn btn-secondary btn-sm">Small</button>
+    <button class="btn btn-ghost btn-sm" disabled style="opacity:0.45;cursor:not-allowed;">Disabled</button>
+  </div>
+</body></html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding: 22px 24px; background: var(--bg); }
+  .meta { font: 600 10px/1 var(--font-sans); letter-spacing: var(--tr-eyebrow); text-transform: uppercase; color: var(--fg-3); margin-bottom: 12px; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+  label { display:block; font: 600 11px/1.2 var(--font-sans); color: var(--fg-2); margin-bottom: 6px; }
+  .field { background: #fff; border: 1px solid var(--border); border-radius: var(--r-md); padding: 9px 12px; font: 14px/1.3 var(--font-sans); color: var(--fg-1); width: 100%; box-sizing: border-box; }
+  .field:focus { outline: 2px solid var(--rf-ochre-300); outline-offset: 1px; border-color: var(--accent); }
+  .field-error { border-color: var(--rf-rust-500); background: var(--rf-rust-100); }
+  .hint { font: 11px/1 var(--font-sans); color: var(--fg-3); margin-top: 4px; }
+  .err  { font: 11px/1 var(--font-sans); color: var(--rf-rust-500); margin-top: 4px; }
+  select.field { appearance: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%231F1D18' stroke-width='1.5'><path d='M1 1.5L6 6.5L11 1.5'/></svg>"); background-repeat: no-repeat; background-position: right 12px center; padding-right: 32px; }
+  .check { display:flex; align-items:center; gap: 8px; font: 14px/1 var(--font-sans); color: var(--fg-1); }
+  .check input { width: 16px; height: 16px; accent-color: var(--accent); }
+</style></head>
+<body>
+  <div class="meta">Form inputs</div>
+  <div class="grid">
+    <div>
+      <label>Email</label>
+      <input class="field" value="marcus@ridgelinefoods.co" />
+      <div class="hint">We'll send your receipt here.</div>
+    </div>
+    <div>
+      <label>Carrier</label>
+      <select class="field"><option>Peak Logistics</option><option>Heartland Freight</option><option>Coastal Express</option></select>
+    </div>
+    <div>
+      <label>Estimated accrual</label>
+      <input class="field field-error" value="$12.4K" />
+      <div class="err">Outside ±15% of trailing 3-mo average.</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px;justify-content:center;">
+      <label class="check"><input type="checkbox" checked /> Auto-post journal entry</label>
+      <label class="check"><input type="checkbox" /> Notify Marcus on variance &gt; $5K</label>
+    </div>
+  </div>
+</body></html>

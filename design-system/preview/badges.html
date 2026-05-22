@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px 24px; background: var(--bg); }
+  .meta { font: 600 10px/1 var(--font-sans); letter-spacing: var(--tr-eyebrow); text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+  .row { display:flex; flex-wrap:wrap; gap: 8px 10px; align-items: center; }
+  .badge { display:inline-flex; align-items:center; gap:6px; font: 600 11px/1 var(--font-sans); padding: 5px 10px; border-radius: 999px; letter-spacing: 0.02em; }
+  .badge .dot { width:6px; height:6px; border-radius:50%; }
+  .badge-new { background: var(--accent); color: var(--accent-fg); }
+  .badge-success { background: var(--rf-pine-100); color: var(--rf-pine-600); }
+  .badge-warn { background: var(--rf-ochre-100); color: var(--rf-ochre-800); }
+  .badge-danger { background: var(--rf-rust-100); color: var(--rf-rust-700); }
+  .badge-info { background: #DCE6EE; color: var(--rf-sky-600); }
+  .badge-neutral { background: var(--rf-bone-200); color: var(--fg-2); }
+  .tag { font-family: var(--font-mono); font-size: 11px; padding: 4px 8px; border-radius: 4px; background: var(--bg-card); border: 1px solid var(--border); color: var(--fg-2); }
+</style></head>
+<body>
+  <div class="meta">Badges &amp; tags</div>
+  <div class="row">
+    <span class="badge badge-new">New batch</span>
+    <span class="badge badge-success"><span class="dot" style="background:currentColor"></span>Booked</span>
+    <span class="badge badge-warn"><span class="dot" style="background:currentColor"></span>Awaiting invoice</span>
+    <span class="badge badge-danger"><span class="dot" style="background:currentColor"></span>Variance flagged</span>
+    <span class="badge badge-info">Trailing 3-mo avg</span>
+    <span class="badge badge-neutral">Subscribe &amp; save</span>
+  </div>
+  <div class="row" style="margin-top:12px;">
+    <span class="tag">SKU · RDG-AB-12</span>
+    <span class="tag">CARRIER · PEAK</span>
+    <span class="tag">ZONE · MTN-WEST</span>
+    <span class="tag">$32,118.42</span>
+    <span class="tag">12g protein</span>
+  </div>
+</body></html>

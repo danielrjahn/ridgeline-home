@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 22px 28px; background: var(--bg); }
+  .meta { font: 600 10px/1 var(--font-sans); letter-spacing: var(--tr-eyebrow); text-transform: uppercase; color: var(--fg-3); margin-bottom: 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 6px 10px; font: 13px/1.2 var(--font-mono); text-align: right; }
+  th { color: var(--fg-3); font-weight: 600; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--border); }
+  td:first-child, th:first-child { text-align: left; }
+  td.num { font-feature-settings: "tnum" 1; }
+  .pos { color: var(--rf-pine-600); }
+  .neg { color: var(--rf-rust-500); }
+</style></head>
+<body>
+  <div class="meta">Mono / Tabular — JetBrains Mono</div>
+  <table>
+    <tr><th>Carrier</th><th>Shipments</th><th>Accrual</th><th>Actual</th><th>Δ</th></tr>
+    <tr><td>Peak Logistics</td><td class="num">62</td><td class="num">$31,840.00</td><td class="num">$32,118.42</td><td class="num neg">−$278.42</td></tr>
+    <tr><td>Heartland Freight</td><td class="num">54</td><td class="num">$28,210.50</td><td class="num">$27,994.10</td><td class="num pos">+$216.40</td></tr>
+    <tr><td>Coastal Express</td><td class="num">44</td><td class="num">$24,755.25</td><td class="num">$25,182.30</td><td class="num neg">−$427.05</td></tr>
+  </table>
+</body></html>
