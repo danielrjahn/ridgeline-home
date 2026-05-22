@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220">
+  
+  <g stroke="#2E2B25" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    
+    <rect x="44" y="18" width="72" height="22" rx="3" fill="#C9883B"></rect>
+    <path d="M44 30 L116 30" opacity="0.6"></path>
+    
+    <path d="M38 42 L122 42 L126 58 L126 196 Q 126 208 114 208 L46 208 Q 34 208 34 196 L34 58 Z" fill="#FBF8F1"></path>
+    
+    <rect x="46" y="88" width="68" height="78" fill="#F4EFE6"></rect>
+    <text x="80" y="116" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="13" fill="#2E2B25" stroke="none">Ridgeline</text>
+    <line x1="62" y1="124" x2="98" y2="124"></line>
+    <text x="80" y="140" text-anchor="middle" font-family="Geist, sans-serif" font-size="6" font-weight="600" fill="#6B6354" stroke="none" letter-spacing="0.6">ALMOND BUTTER</text>
+    <text x="80" y="154" text-anchor="middle" font-family="Geist, sans-serif" font-size="5" fill="#A8946F" stroke="none">12 oz · 340 g</text>
+    
+    <path d="M58 78 L66 70 L72 76 L82 64 L92 76 L100 70 L108 78" stroke-width="1"></path>
+  </g>
+</svg>

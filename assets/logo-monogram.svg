@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Ridgeline Foods monogram">
+  <defs>
+    <clipPath id="rfCircle"><circle cx="60" cy="60" r="56"></circle></clipPath>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="currentColor"></circle>
+  <g clip-path="url(#rfCircle)" fill="none" stroke="#F4EFE6" stroke-width="1.2" opacity="0.45">
+    
+    <path d="M-10 30 Q 20 22 50 28 T 130 26"></path>
+    <path d="M-10 42 Q 24 32 56 40 T 130 38"></path>
+    <path d="M-10 56 Q 28 46 60 56 T 130 52"></path>
+    <path d="M-10 72 Q 30 60 64 72 T 130 68"></path>
+    <path d="M-10 88 Q 32 76 68 88 T 130 84"></path>
+    <path d="M-10 104 Q 34 92 72 104 T 130 100"></path>
+  </g>
+  
+  <text x="60" y="82" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-weight="400" font-size="84" fill="#F4EFE6">R</text>
+</svg>
