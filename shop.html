@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop · Ridgeline Foods</title>
+  <meta name="description" content="The full Ridgeline line — trail mixes, nut butters, and protein bars." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/colors_and_type.css" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="Ridgeline Foods home">
+        <img src="assets/mark-ridge.svg" alt="" />
+        <span class="nav-brand-word">Ridgeline</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="shop.html" class="is-active">Shop</a>
+        <a href="index.html#subscribe">Subscribe</a>
+        <a href="story.html">Our story</a>
+        <a href="field-notes.html">Field notes</a>
+        <a href="wholesale.html">Wholesale</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Search"><i data-lucide="search" style="width:18px;height:18px"></i></button>
+        <button class="nav-icon-btn" aria-label="Account"><i data-lucide="user" style="width:18px;height:18px"></i></button>
+        <button class="nav-cart" aria-label="Cart">
+          <i data-lucide="shopping-bag" style="width:16px;height:16px"></i>
+          <span class="nav-cart-num">2</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-compact">
+      <div class="topo" aria-hidden="true"></div>
+      <div class="hero-compact-inner">
+        <div class="eyebrow-row" style="justify-content: center;">
+          <span class="eyebrow-dot"></span>
+          The line · spring 2026
+        </div>
+        <h1>The whole <em>line.</em></h1>
+        <p class="lede">
+          Nine SKUs across three families. Built with six ingredients or fewer.
+          Free shipping over $40 in the lower 48.
+        </p>
+      </div>
+    </section>
+
+    <section class="container" style="padding-top: 36px; padding-bottom: 96px;">
+      <div class="chip-row" id="chips">
+        <button class="chip is-on" data-filter="all">All · 9</button>
+        <button class="chip" data-filter="mix">Trail mixes · 3</button>
+        <button class="chip" data-filter="butter">Nut butters · 3</button>
+        <button class="chip" data-filter="bar">Protein bars · 3</button>
+        <div class="chip-sep"></div>
+        <select class="sort-select" aria-label="Sort">
+          <option>Sort · Best sellers</option>
+          <option>Sort · Newest</option>
+          <option>Sort · Price, low to high</option>
+          <option>Sort · Price, high to low</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="grid">
+        <!-- Trail mixes -->
+        <a class="product-card" data-cat="mix" href="product.html">
+          <span class="product-tag">Best seller</span>
+          <div class="product-art"><img src="assets/illustration-trailmix.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-TM-08</div>
+            <h3 class="product-name">Basin Trail Mix</h3>
+            <p class="product-desc">Almonds, oats, cacao, dried cranberry, pumpkin seed.</p>
+            <div class="product-foot">
+              <span class="product-price">$14.00</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+        <a class="product-card" data-cat="mix" href="product.html">
+          <div class="product-art"><img src="assets/illustration-trailmix.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-TM-09</div>
+            <h3 class="product-name">Granite Trail Mix</h3>
+            <p class="product-desc">Pecans, sunflower seed, dried cherry, dark chocolate, smoked salt.</p>
+            <div class="product-foot">
+              <span class="product-price">$15.00</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+        <a class="product-card" data-cat="mix" href="product.html">
+          <div class="product-art"><img src="assets/illustration-trailmix.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-TM-10</div>
+            <h3 class="product-name">High Camp Trail Mix</h3>
+            <p class="product-desc">Cashews, oats, golden raisin, coconut chip, sea salt.</p>
+            <div class="product-foot">
+              <span class="product-price">$14.00</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Nut butters -->
+        <a class="product-card" data-cat="butter" href="product.html">
+          <div class="product-art"><img src="assets/illustration-jar.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-AB-12</div>
+            <h3 class="product-name">Almond Butter</h3>
+            <p class="product-desc">Single-origin California almonds, slow-roasted. Nothing else.</p>
+            <div class="product-foot">
+              <span class="product-price">$18.00</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+        <a class="product-card" data-cat="butter" href="product.html">
+          <span class="product-tag">Limited</span>
+          <div class="product-art"><img src="assets/illustration-jar.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-PB-12</div>
+            <h3 class="product-name">Pecan Butter</h3>
+            <p class="product-desc">Texas pecans, slow-roasted with a pinch of Colorado sea salt.</p>
+            <div class="product-foot">
+              <span class="product-price">$22.00</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+        <a class="product-card" data-cat="butter" href="product.html">
+          <div class="product-art"><img src="assets/illustration-jar.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-CB-12</div>
+            <h3 class="product-name">Cashew Butter</h3>
+            <p class="product-desc">Two-ingredient cashew butter. Roasted slow, salted lightly.</p>
+            <div class="product-foot">
+              <span class="product-price">$19.00</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Bars -->
+        <a class="product-card" data-cat="bar" href="product.html">
+          <span class="product-tag">New</span>
+          <div class="product-art is-bar"><img src="assets/illustration-bar.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-PB-CS</div>
+            <h3 class="product-name">Cacao + Sea Salt Bar</h3>
+            <p class="product-desc">12 g plant protein. Cold-pressed, never extruded.</p>
+            <div class="product-foot">
+              <span class="product-price">$3.50</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+        <a class="product-card" data-cat="bar" href="product.html">
+          <div class="product-art is-bar"><img src="assets/illustration-bar.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-PB-CO</div>
+            <h3 class="product-name">Coffee + Date Bar</h3>
+            <p class="product-desc">11 g protein. Cold brew from a Denver roaster, dates from the Coachella Valley.</p>
+            <div class="product-foot">
+              <span class="product-price">$3.50</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+        <a class="product-card" data-cat="bar" href="product.html">
+          <div class="product-art is-bar"><img src="assets/illustration-bar.svg" alt="" /></div>
+          <div class="product-body">
+            <div class="product-sku">RDG-PB-PB</div>
+            <h3 class="product-name">Peanut + Honey Bar</h3>
+            <p class="product-desc">13 g protein. Honey from a co-op apiary in San Luis Valley.</p>
+            <div class="product-foot">
+              <span class="product-price">$3.50</span>
+              <span class="product-add">Add to pack <i data-lucide="plus" style="width:14px;height:14px"></i></span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Variety pack CTA -->
+      <div style="margin-top: 56px; background: var(--rf-bone-200); border-radius: var(--r-xl); padding: 36px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center;">
+        <div>
+          <div class="eyebrow-row"><span class="eyebrow-dot"></span>Variety pack</div>
+          <h2 style="font-family: var(--font-display); font-size: 44px; line-height: 1; letter-spacing: -0.02em; font-weight: 400; margin: 12px 0 14px;">Try the line — <em style="font-style: italic; color: var(--accent);">one of each.</em></h2>
+          <p style="font-size: 16px; color: var(--fg-2); line-height: 1.55; margin: 0 0 22px; max-width: 480px;">
+            Three bars, one trail mix, one almond butter. Wrapped in our compostable kraft box.
+            $32, ships free.
+          </p>
+          <a class="btn btn-primary" href="product.html">
+            Add the sampler
+            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+          </a>
+        </div>
+        <div style="display: flex; justify-content: center; gap: 16px; align-items: center;">
+          <img src="assets/illustration-jar.svg" alt="" style="height: 140px;" />
+          <img src="assets/illustration-bar.svg" alt="" style="height: 70px;" />
+          <img src="assets/illustration-trailmix.svg" alt="" style="height: 130px;" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-wordmark.svg" alt="Ridgeline Foods" />
+        <p class="footer-tag">Premium snacks for the long carry. Denver, CO.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width:16px;height:16px"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube" style="width:16px;height:16px"></i></a>
+          <a href="#" aria-label="Strava"><i data-lucide="activity" style="width:16px;height:16px"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Shop</div>
+        <ul>
+          <li><a href="shop.html">Trail mixes</a></li>
+          <li><a href="shop.html">Nut butters</a></li>
+          <li><a href="shop.html">Protein bars</a></li>
+          <li><a href="shop.html">Variety packs</a></li>
+          <li><a href="shop.html">Gift cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Learn</div>
+        <ul>
+          <li><a href="story.html">Our sourcing</a></li>
+          <li><a href="field-notes.html">Field notes</a></li>
+          <li><a href="field-notes.html">Recipes</a></li>
+          <li><a href="story.html">Sustainability</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Wholesale</div>
+        <ul>
+          <li><a href="wholesale.html">For grocers</a></li>
+          <li><a href="wholesale.html">For outfitters</a></li>
+          <li><a href="wholesale.html">For corporate</a></li>
+          <li><a href="wholesale.html">Become a stockist</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-head">Company</div>
+        <ul>
+          <li><a href="story.html">About</a></li>
+          <li><a href="field-notes.html">Press</a></li>
+          <li><a href="story.html">Careers</a></li>
+          <li><a href="faq.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <div>© 2026 Ridgeline Foods, PBC · Denver, CO</div>
+      <div class="footer-legal-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Category filter chips
+    const chips = document.getElementById('chips');
+    const grid = document.getElementById('grid');
+    chips.addEventListener('click', e => {
+      const chip = e.target.closest('.chip');
+      if (!chip) return;
+      chips.querySelectorAll('.chip').forEach(c => c.classList.remove('is-on'));
+      chip.classList.add('is-on');
+      const f = chip.dataset.filter;
+      grid.querySelectorAll('.product-card').forEach(card => {
+        card.style.display = (f === 'all' || card.dataset.cat === f) ? '' : 'none';
+      });
+    });
+    window.addEventListener('load', () => window.lucide && window.lucide.createIcons());
+  </script>
+</body>
+</html>
